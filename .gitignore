@@ -1,0 +1,9 @@
+node_modules/
+dist/
+logs/
+*.log
+.env
+.env.*
+!.env.example
+!hostel-backend/sample.env
+.DS_Store
